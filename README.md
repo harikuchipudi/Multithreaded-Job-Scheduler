@@ -33,12 +33,12 @@ cmake --build . --config Release
 - `examples/example_main.cpp` — demo program
 - `CMakeLists.txt` — build config
 
-## Extensions & Interview Upsells (things you can implement next)
-- Work-stealing thread pool
-- Lock-free task queue (using atomics)
-- Task cancellation & futures
-- Performance benchmarks & microbenchmarks
-- Integration tests and CI (GitHub Actions)
+<!--## Extensions & Interview Upsells (things you can implement next)-->
+<!--- Work-stealing thread pool-->
+<!--- Lock-free task queue (using atomics)-->
+<!--- Task cancellation & futures-->
+<!--- Performance benchmarks & microbenchmarks-->
+<!--- Integration tests and CI (GitHub Actions)-->
 
 ## License
 MIT
