@@ -1,0 +1,2 @@
+/usr/bin/ar qc libjobscheduler.a CMakeFiles/jobscheduler.dir/src/ThreadPool.cpp.o CMakeFiles/jobscheduler.dir/src/JobScheduler.cpp.o
+/usr/bin/ranlib libjobscheduler.a
